@@ -374,7 +374,7 @@ ggSpine=function (data, mapping, stat = "count", position = "fill", palette = "B
         }
 
         p<- p+ scale_fill_brewer(palette = palette, direction = direction,
-                                 guide = FALSE) + ylab("")
+                                 guide = "none") + ylab("")
     } else{
         p <- p + ylab("count")+guides(fill=guide_legend(reverse=TRUE))
 

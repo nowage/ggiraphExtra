@@ -45,7 +45,7 @@ ggHSD=function(tukey,no=1,digits=2,interactive=FALSE){
         geom_point_interactive(size=3)+
         coord_flip()+
         ylab(lab)+xlab("")+
-        guides(colour=FALSE,label=FALSE)+
+        guides(colour="none",label="none")+
         ggtitle("95% family-wise confidence level")+
         theme(plot.title=element_text(size=rel(2)),
               axis.text.y=element_text(angle=90,size=rel(1.5),hjust=0.5),

@@ -69,7 +69,7 @@ ggErrorBar=function(data,mapping,interactive=FALSE,digits=1,mode=2,errorbar="se"
     dat$id=as.character(1:nrow(dat))
     dat
     if(is.null(B)) {
-        p<-ggplot(dat,aes_string(x=xvar,fill=xvar,y=yvar,tooltip="label",data_id="id"))+guides(fill=FALSE)
+        p<-ggplot(dat,aes_string(x=xvar,fill=xvar,y=yvar,tooltip="label",data_id="id"))+guides(fill="none")
     } else {
         p<-ggplot(dat,aes_string(x=xvar,fill=groupvar,y=yvar,tooltip="label",data_id="id"))
     }

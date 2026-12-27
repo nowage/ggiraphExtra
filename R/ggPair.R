@@ -136,7 +136,7 @@ ggPair=function(data,mapping=NULL,rescale=FALSE,idcolor=TRUE,horizontal=FALSE,us
         if(horizontal) p<-p+coord_flip()
         p
         if(!is.null(colorvar)) {
-                if(colorvar=="id") p <- p+guides(colour=FALSE)
+                if(colorvar=="id") p <- p+guides(colour="none")
         }
         if((varcount==2)){
                 longdf1=longdf[longdf[["variable"]]==xvars[1],]

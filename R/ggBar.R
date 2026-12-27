@@ -133,7 +133,7 @@ ggBar=function(data,mapping,
 
                 }
         }
-        if(fillvar==xvar) p<-p+guides(fill=FALSE)
+        if(fillvar==xvar) p<-p+guides(fill="none")
 
         p<-p+labs(x=xlab,fill=filllab,y="count")
         if(yangle!=0) p<-p+theme(axis.text.y=element_text(angle=yangle,hjust = 0.5))

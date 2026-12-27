@@ -170,7 +170,7 @@ ggAncova.lm=function(x,label=NULL,digits=1,interactive=FALSE,...){
     p<-ggplot(data=df,aes_string(x=x,y=y,colour="colour",fill=A))+
         geom_point_interactive(aes_string(tooltip="label",data_id="data_id"))+
         facet_grid(as.formula(paste(".~",A)),margins=TRUE)+
-        guides(colour=FALSE,fill=FALSE,linetype=FALSE)+
+        guides(colour="none",fill="none",linetype="none")+
         #geom_abline(data=df1,aes_string(slope="slope",intercept="intercept",
         #                                colour="colour",linetype="colour"))
         geom_path_interactive(data=df2,aes_string(colour="color",tooltip="tooltip",data_id="data_id",
